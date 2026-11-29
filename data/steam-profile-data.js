@@ -4,8 +4,8 @@ const steamData = {
         "nickname": "kiwwij",
         "avatar": "https://avatars.steamstatic.com/eaa8e63a078d8b68c1868be2e89309326522f784_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/serhiosergey/",
-        "status": "Online",
-        "statusColor": "#4CAF50",
+        "status": "Offline",
+        "statusColor": "#9E9E9E",
         "level": 41,
         "age": 6.8
     },
@@ -22,20 +22,20 @@ const steamData = {
             "url": "https://store.steampowered.com/app/570"
         },
         {
-            "appid": 814380,
-            "name": "Sekiro™: Shadows Die Twice",
-            "playtime_2weeks": 13.5,
-            "hours": 40.8,
-            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/header.jpg",
-            "url": "https://store.steampowered.com/app/814380"
-        },
-        {
             "appid": 1643320,
             "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
             "playtime_2weeks": 12.1,
             "hours": 16.9,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1643320/header.jpg",
             "url": "https://store.steampowered.com/app/1643320"
+        },
+        {
+            "appid": 814380,
+            "name": "Sekiro™: Shadows Die Twice",
+            "playtime_2weeks": 8.8,
+            "hours": 40.8,
+            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/header.jpg",
+            "url": "https://store.steampowered.com/app/814380"
         },
         {
             "appid": 3419430,
@@ -250,8 +250,7 @@ const steamData = {
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172620/header.jpg",
             "url": "https://store.steampowered.com/app/1172620",
             "tags": [
-                "Экшены",
-                "Приключенческие игры"
+                "Без жанра"
             ]
         },
         {
