@@ -16,7 +16,7 @@ const steamData = {
         {
             "appid": 570,
             "name": "Dota 2",
-            "playtime_2weeks": 23.1,
+            "playtime_2weeks": 22.2,
             "hours": 3807.9,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg",
             "url": "https://store.steampowered.com/app/570"
@@ -24,18 +24,10 @@ const steamData = {
         {
             "appid": 1643320,
             "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-            "playtime_2weeks": 12.1,
-            "hours": 16.9,
+            "playtime_2weeks": 13.8,
+            "hours": 18.6,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1643320/header.jpg",
             "url": "https://store.steampowered.com/app/1643320"
-        },
-        {
-            "appid": 814380,
-            "name": "Sekiro™: Shadows Die Twice",
-            "playtime_2weeks": 8.8,
-            "hours": 40.8,
-            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/header.jpg",
-            "url": "https://store.steampowered.com/app/814380"
         },
         {
             "appid": 3419430,
@@ -52,6 +44,14 @@ const steamData = {
             "hours": 1.3,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4255580/header.jpg",
             "url": "https://store.steampowered.com/app/4255580"
+        },
+        {
+            "appid": 814380,
+            "name": "Sekiro™: Shadows Die Twice",
+            "playtime_2weeks": 1.1,
+            "hours": 40.8,
+            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/header.jpg",
+            "url": "https://store.steampowered.com/app/814380"
         },
         {
             "appid": 431960,
@@ -250,7 +250,8 @@ const steamData = {
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172620/header.jpg",
             "url": "https://store.steampowered.com/app/1172620",
             "tags": [
-                "Без жанра"
+                "Экшены",
+                "Приключенческие игры"
             ]
         },
         {
