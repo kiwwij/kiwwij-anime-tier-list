@@ -4,8 +4,8 @@ const steamData = {
         "nickname": "kiwwij",
         "avatar": "https://avatars.steamstatic.com/eaa8e63a078d8b68c1868be2e89309326522f784_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/serhiosergey/",
-        "status": "Offline",
-        "statusColor": "#9E9E9E",
+        "status": "In Game",
+        "statusColor": "#4CAF50",
         "level": 41,
         "age": 6.8
     },
@@ -24,18 +24,10 @@ const steamData = {
         {
             "appid": 1643320,
             "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-            "playtime_2weeks": 13.8,
-            "hours": 18.6,
+            "playtime_2weeks": 15.9,
+            "hours": 20.7,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1643320/header.jpg",
             "url": "https://store.steampowered.com/app/1643320"
-        },
-        {
-            "appid": 3419430,
-            "name": "Bongo Cat",
-            "playtime_2weeks": 1.9,
-            "hours": 1.9,
-            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3419430/header.jpg",
-            "url": "https://store.steampowered.com/app/3419430"
         },
         {
             "appid": 4255580,
@@ -46,12 +38,12 @@ const steamData = {
             "url": "https://store.steampowered.com/app/4255580"
         },
         {
-            "appid": 814380,
-            "name": "Sekiro™: Shadows Die Twice",
-            "playtime_2weeks": 1.1,
-            "hours": 40.8,
-            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/header.jpg",
-            "url": "https://store.steampowered.com/app/814380"
+            "appid": 3419430,
+            "name": "Bongo Cat",
+            "playtime_2weeks": 0.9,
+            "hours": 1.9,
+            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3419430/header.jpg",
+            "url": "https://store.steampowered.com/app/3419430"
         },
         {
             "appid": 431960,
@@ -250,8 +242,7 @@ const steamData = {
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172620/header.jpg",
             "url": "https://store.steampowered.com/app/1172620",
             "tags": [
-                "Экшены",
-                "Приключенческие игры"
+                "Без жанра"
             ]
         },
         {
