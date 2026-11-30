@@ -428,6 +428,13 @@ const musicData = [
         "durationSeconds": 107
     },
     {
+        "title": "метр 90 ростом",
+        "artist": "кариолемма",
+        "playlist": "annoying noise",
+        "duration": "2:08",
+        "durationSeconds": 128
+    },
+    {
         "title": "Unravel",
         "artist": "TK from Ling tosite sigure",
         "playlist": "Off Screen",
@@ -1184,11 +1191,11 @@ const musicData = [
         "durationSeconds": 341
     },
     {
-        "title": "метр 90 ростом",
-        "artist": "кариолемма",
+        "title": "автоспорт — пожалуйста, только не домой (кавер пэс)",
+        "artist": "Artaeme",
         "playlist": "grave 2.0",
-        "duration": "2:08",
-        "durationSeconds": 128
+        "duration": "3:15",
+        "durationSeconds": 195
     },
     {
         "title": "Весь этот мир",
@@ -8459,23 +8466,23 @@ const musicData = [
 ];
 const musicStats = {
     "totalViews": 1872,
-    "totalDurationSec": 217723,
+    "totalDurationSec": 217918,
     "lastUpdated": "Auto-generated"
 };
 const playlistsMeta = {
     "annoying noise": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=COHrttgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3kLhgqpcifAO4j_AOj8srw3dBSFxw"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CODOt9gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3mRRr5E_6e81YLqz08LUl--6EaU5w"
     },
     "Off Screen": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=COHrttgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3mRtU2zGeKaV6klT3hXEMAmXUX-KA"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CODOt9gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3kfodhNLXZ0Zl-nX7AtO5dWhmjv6w"
     },
     "grave 2.0": {
-        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=COLrttgG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3ln6_wGgeGzhXTv4mmaFQm8lKtt5g"
+        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=COHOt9gG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3nzw8iSBYbV5fbz9cOD6CSTppgesw"
     },
     "Game OSTs": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=COXrttgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3ld7P5nLRezJBlxuFedWcP8noBPpQ"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=COXOt9gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3nYpHrrFaZ3Ahn6-110a20NN-NFNQ"
     },
     "breakcore": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=COXrttgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3k0IT6lGRo79DT2Icy726RyC7ehLQ"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=COXOt9gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3kn0chnhlqBlojqqTuV2nkYF7fCOQ"
     }
 };
