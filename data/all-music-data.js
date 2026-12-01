@@ -2269,7 +2269,7 @@ const musicData = [
         "durationSeconds": 193
     },
     {
-        "title": "Машина",
+        "title": "NIKITA - МАШИНА [OFFICIAL VIDEO]",
         "artist": "Nikita",
         "playlist": "grave 2.0",
         "duration": "3:31",
@@ -5049,7 +5049,7 @@ const musicData = [
     },
     {
         "title": "SLAVA MARLOW — МАНИЯ ⊃｡•́‿•̀｡⊃━✿✿✿✿✿✿_ [ЭЛЬФ 1]",
-        "artist": "Слава КПСС, SLAVA MARLOW",
+        "artist": "SLAVA MARLOW",
         "playlist": "grave 2.0",
         "duration": "2:48",
         "durationSeconds": 168
@@ -5077,7 +5077,7 @@ const musicData = [
     },
     {
         "title": "Правило 34",
-        "artist": "Denks",
+        "artist": "denks",
         "playlist": "grave 2.0",
         "duration": "3:32",
         "durationSeconds": 212
@@ -8471,18 +8471,18 @@ const musicStats = {
 };
 const playlistsMeta = {
     "annoying noise": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CKnJutgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3kveO-z8-k6ajyOxTnBTke4CLLUsw"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CMGnvNgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3lJ5LFtGQnCsdQSXiTMbI_DXjAJEw"
     },
     "Off Screen": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CKrJutgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3l43t6zSB_qafJnwyVvJnLmPqmOUw"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CMKnvNgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3np0-uGpiGi-34PO9c5nn4cQrdXuw"
     },
     "grave 2.0": {
-        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CKrJutgG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3llhKvSxzXB-P6aHRlvQ2lJTnrgaw"
+        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CMOnvNgG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3ll0i4FXh1WsVp9cOwcLAkffeKUfg"
     },
     "Game OSTs": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CK3JutgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3ngAculAu11sPGTWojI8ek7YfX5RQ"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CMenvNgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3n483fseYhcGHImNUvDRF4bStExIQ"
     },
     "breakcore": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CK3JutgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3lTAwLX_6eRbIYsKfyXXRjQ_Zpevw"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CMenvNgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3mMKwWwQJ3_QWsjCvnIEWfvtwMf5Q"
     }
 };
