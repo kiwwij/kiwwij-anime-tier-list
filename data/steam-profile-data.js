@@ -32,7 +32,7 @@ const steamData = {
         {
             "appid": 4255580,
             "name": "Mouse X",
-            "playtime_2weeks": 1.3,
+            "playtime_2weeks": 0.9,
             "hours": 1.3,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4255580/header.jpg",
             "url": "https://store.steampowered.com/app/4255580"
@@ -52,14 +52,6 @@ const steamData = {
             "hours": 194.1,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1905180/header.jpg",
             "url": "https://store.steampowered.com/app/1905180"
-        },
-        {
-            "appid": 3419430,
-            "name": "Bongo Cat",
-            "playtime_2weeks": 0.0,
-            "hours": 1.9,
-            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3419430/header.jpg",
-            "url": "https://store.steampowered.com/app/3419430"
         }
     ],
     "top_games": [
@@ -216,7 +208,7 @@ const steamData = {
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
             "url": "https://store.steampowered.com/app/1091500",
             "tags": [
-                "Ролевые игры"
+                "Без жанра"
             ]
         },
         {
