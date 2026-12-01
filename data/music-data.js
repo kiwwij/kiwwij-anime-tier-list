@@ -304,9 +304,14 @@ const musicData = [
         "title": "дырки в штанах",
         "artist": "madk1d",
         "playlist": "annoying noise"
+    },
+    {
+        "title": "метр 90 ростом",
+        "artist": "кариолемма",
+        "playlist": "annoying noise"
     }
 ];
 const musicStats = {
     "totalViews": 22,
-    "totalDurationSec": 8304
+    "totalDurationSec": 8432
 };
