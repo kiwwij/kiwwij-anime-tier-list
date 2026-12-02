@@ -10,14 +10,14 @@ const steamData = {
         "age": 6.8
     },
     "stats": {
-        "total_games": 309
+        "total_games": 312
     },
     "recent_games": [
         {
             "appid": 570,
             "name": "Dota 2",
-            "playtime_2weeks": 22.3,
-            "hours": 3808.1,
+            "playtime_2weeks": 22.4,
+            "hours": 3808.2,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg",
             "url": "https://store.steampowered.com/app/570"
         },
@@ -30,6 +30,14 @@ const steamData = {
             "url": "https://store.steampowered.com/app/1643320"
         },
         {
+            "appid": 431960,
+            "name": "Wallpaper Engine",
+            "playtime_2weeks": 0.3,
+            "hours": 25.5,
+            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/431960/header.jpg",
+            "url": "https://store.steampowered.com/app/431960"
+        },
+        {
             "appid": 920490,
             "name": "Driver Booster for Steam",
             "playtime_2weeks": 0.3,
@@ -38,12 +46,12 @@ const steamData = {
             "url": "https://store.steampowered.com/app/920490"
         },
         {
-            "appid": 431960,
-            "name": "Wallpaper Engine",
-            "playtime_2weeks": 0.3,
-            "hours": 25.5,
-            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/431960/header.jpg",
-            "url": "https://store.steampowered.com/app/431960"
+            "appid": 19680,
+            "name": "Alice: Madness Returns",
+            "playtime_2weeks": 0.2,
+            "hours": 0.2,
+            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/19680/header.jpg",
+            "url": "https://store.steampowered.com/app/19680"
         },
         {
             "appid": 4255580,
@@ -66,7 +74,7 @@ const steamData = {
         {
             "appid": 570,
             "name": "Dota 2",
-            "hours": 3808.1,
+            "hours": 3808.2,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg",
             "url": "https://store.steampowered.com/app/570",
             "tags": [
