@@ -4,20 +4,20 @@ const steamData = {
         "nickname": "kiwwij",
         "avatar": "https://avatars.steamstatic.com/7c0b74ccea58f25e7e04788d5ae2b3c34cd695e7_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/serhiosergey/",
-        "status": "Offline",
-        "statusColor": "#9E9E9E",
+        "status": "In Game",
+        "statusColor": "#4CAF50",
         "level": 41,
         "age": 6.8
     },
     "stats": {
-        "total_games": 312
+        "total_games": 311
     },
     "recent_games": [
         {
             "appid": 570,
             "name": "Dota 2",
-            "playtime_2weeks": 22.4,
-            "hours": 3808.2,
+            "playtime_2weeks": 20.8,
+            "hours": 3810.8,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg",
             "url": "https://store.steampowered.com/app/570"
         },
@@ -28,6 +28,14 @@ const steamData = {
             "hours": 22.1,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1643320/header.jpg",
             "url": "https://store.steampowered.com/app/1643320"
+        },
+        {
+            "appid": 2947440,
+            "name": "SILENT HILL f",
+            "playtime_2weeks": 1.4,
+            "hours": 1.4,
+            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2947440/header.jpg",
+            "url": "https://store.steampowered.com/app/2947440"
         },
         {
             "appid": 431960,
@@ -44,6 +52,14 @@ const steamData = {
             "hours": 18.0,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/920490/header.jpg",
             "url": "https://store.steampowered.com/app/920490"
+        },
+        {
+            "appid": 2362060,
+            "name": "CODE VEIN II",
+            "playtime_2weeks": 0.2,
+            "hours": 0.2,
+            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2362060/header.jpg",
+            "url": "https://store.steampowered.com/app/2362060"
         },
         {
             "appid": 19680,
@@ -74,7 +90,7 @@ const steamData = {
         {
             "appid": 570,
             "name": "Dota 2",
-            "hours": 3808.2,
+            "hours": 3810.8,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg",
             "url": "https://store.steampowered.com/app/570",
             "tags": [
