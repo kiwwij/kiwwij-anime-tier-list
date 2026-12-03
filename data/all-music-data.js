@@ -288,13 +288,6 @@ const musicData = [
         "durationSeconds": 264
     },
     {
-        "title": "ты не одна",
-        "artist": "диссоциативное расстройство",
-        "playlist": "annoying noise",
-        "duration": "1:57",
-        "durationSeconds": 117
-    },
-    {
         "title": "прости я не знаю",
         "artist": "Серега Пират",
         "playlist": "annoying noise",
@@ -1189,6 +1182,13 @@ const musicData = [
         "playlist": "Off Screen",
         "duration": "5:41",
         "durationSeconds": 341
+    },
+    {
+        "title": "девчачий",
+        "artist": "тенденция, морали нет",
+        "playlist": "grave 2.0",
+        "duration": "1:40",
+        "durationSeconds": 100
     },
     {
         "title": "автоспорт — пожалуйста, только не домой (кавер пэс)",
@@ -8466,23 +8466,23 @@ const musicData = [
 ];
 const musicStats = {
     "totalViews": 1899,
-    "totalDurationSec": 217925,
+    "totalDurationSec": 217908,
     "lastUpdated": "Auto-generated"
 };
 const playlistsMeta = {
     "annoying noise": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CIC3v9gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3nppdxTjAclLBTuMoVogojb66uk1Q"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CJPPxNgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3lZ2XdCx940V323K6cxKQq32iA1mQ"
     },
     "Off Screen": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CIC3v9gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3lnE7ZNd4mWeAo07fN14hwZ_Uk6pw"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CJTPxNgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3mcFVVC0RWLV9QufeoD5intDtXnpA"
     },
     "grave 2.0": {
-        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CIG3v9gG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3mTF4Ukhyvf3YghEEL7IL6ou2UKvw"
+        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CJTPxNgG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3nsbFD5gsUThPO7zkatwnGlQl5xMg"
     },
     "Game OSTs": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CIS3v9gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3nrlTQ1rvTD4eV5NU0SeDljTwo62w"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CJfPxNgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3lcsYPcKX3xS1_dX7koJE_PWTeevw"
     },
     "breakcore": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CIS3v9gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3kkWTs2kT-wYrx5AbrYHi6YXA7Ahw"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CJfPxNgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3l_vjGiVgWwIcVOndGTz1TSHIS31g"
     }
 };
