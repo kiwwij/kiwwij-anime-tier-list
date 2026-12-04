@@ -4,13 +4,13 @@ const steamData = {
         "nickname": "kiwwij",
         "avatar": "https://avatars.steamstatic.com/7c0b74ccea58f25e7e04788d5ae2b3c34cd695e7_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/serhiosergey/",
-        "status": "Offline",
-        "statusColor": "#9E9E9E",
+        "status": "Away",
+        "statusColor": "#FFC107",
         "level": 41,
         "age": 6.8
     },
     "stats": {
-        "total_games": 311
+        "total_games": 310
     },
     "recent_games": [
         {
@@ -40,8 +40,8 @@ const steamData = {
         {
             "appid": 2362060,
             "name": "CODE VEIN II",
-            "playtime_2weeks": 0.5,
-            "hours": 0.5,
+            "playtime_2weeks": 1.3,
+            "hours": 1.3,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2362060/header.jpg",
             "url": "https://store.steampowered.com/app/2362060"
         },
@@ -153,7 +153,14 @@ const steamData = {
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2767030/header.jpg",
             "url": "https://store.steampowered.com/app/2767030",
             "tags": [
-                "Без жанра"
+                "Экшены",
+                "Приключенческие игры",
+                "Казуальные игры",
+                "Многопользовательские игры",
+                "Гонки",
+                "Ролевые игры",
+                "Стратегии",
+                "Бесплатные"
             ]
         },
         {
