@@ -7582,6 +7582,20 @@ const musicData = [
         "durationSeconds": 264
     },
     {
+        "title": "悠久の大平原 - Plains of Eternity",
+        "artist": "Joelle",
+        "playlist": "Game OSTs",
+        "duration": "3:37",
+        "durationSeconds": 217
+    },
+    {
+        "title": "月の明り-Ending Version- - TSUKINO AKARI (Ending Theme)",
+        "artist": "Megumi Ida",
+        "playlist": "Game OSTs",
+        "duration": "2:12",
+        "durationSeconds": 132
+    },
+    {
         "title": "Luciferians",
         "artist": "Sewerslvt",
         "playlist": "breakcore",
@@ -8473,23 +8487,23 @@ const musicData = [
 ];
 const musicStats = {
     "totalViews": 1899,
-    "totalDurationSec": 218002,
+    "totalDurationSec": 218351,
     "lastUpdated": "Auto-generated"
 };
 const playlistsMeta = {
     "annoying noise": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CJTHydgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3kmUgfFkyCf3dkRXy9uQxvbrEe46w"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CKLgydgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3l5cWKsNJqfzvdBq0VLdaBINjT0ZA"
     },
     "Off Screen": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CJTHydgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3nYR4gq9U2F6ccRRxtxqCSPk17mwg"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CKLgydgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3l1LOYvtCMFmNGVkLuUxySqJ1OHkQ"
     },
     "grave 2.0": {
-        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CJXHydgG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3mK7NRt8EeME0cICerZnmRV9Yzs9Q"
+        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CKPgydgG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3ka5UXFF4RcriXKbMIOGd4z-vfCkQ"
     },
     "Game OSTs": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CJjHydgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3mqZrOskau5bNBmjU_vaszXxjQPFg"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CKbgydgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3lP1s0szJBnU24igIUcLi6TZmaTFw"
     },
     "breakcore": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CJjHydgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3m3Teev81K1KGUk6aZhwYhyBlsQhg"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CKbgydgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3mlie4eKYPZ0sgdmwkIMzYjty2hzA"
     }
 };
