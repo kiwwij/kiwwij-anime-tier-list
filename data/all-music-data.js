@@ -2962,13 +2962,6 @@ const musicData = [
         "durationSeconds": 132
     },
     {
-        "title": "Cyberpunk: Edgerunner「AMV」WHO'S READY FOR TOMORROW IBDY and Rat Boy",
-        "artist": "RAHiiN",
-        "playlist": "grave 2.0",
-        "duration": "1:57",
-        "durationSeconds": 117
-    },
-    {
         "title": "Mada - Самая (Official music)",
         "artist": "Mada",
         "playlist": "grave 2.0",
@@ -6911,7 +6904,7 @@ const musicData = [
     },
     {
         "title": "Яблоко",
-        "artist": "Velvet Music",
+        "artist": "el'ka, IOWA",
         "playlist": "grave 2.0",
         "duration": "3:04",
         "durationSeconds": 184
@@ -8487,23 +8480,23 @@ const musicData = [
 ];
 const musicStats = {
     "totalViews": 1899,
-    "totalDurationSec": 218351,
+    "totalDurationSec": 218234,
     "lastUpdated": "Auto-generated"
 };
 const playlistsMeta = {
     "annoying noise": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CKLgydgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3l5cWKsNJqfzvdBq0VLdaBINjT0ZA"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CIS5y9gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3krXjTeFlB-vge2T38y1zK9s5NQ_g"
     },
     "Off Screen": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CKLgydgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3l1LOYvtCMFmNGVkLuUxySqJ1OHkQ"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CIS5y9gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3lsdnCXjZfr7COs4AsJlLIoTTNPpQ"
     },
     "grave 2.0": {
-        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CKPgydgG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3ka5UXFF4RcriXKbMIOGd4z-vfCkQ"
+        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CIW5y9gG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3nMtwYV0VqEta0MQh7aoSuryhphjg"
     },
     "Game OSTs": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CKbgydgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3lP1s0szJBnU24igIUcLi6TZmaTFw"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CIm5y9gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3l0_fdjIrxi3Ukege6scFLn1-J4QQ"
     },
     "breakcore": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CKbgydgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3mlie4eKYPZ0sgdmwkIMzYjty2hzA"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CIm5y9gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3k2m4rSoeJ1SsImCantytjq2vr14g"
     }
 };
