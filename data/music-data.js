@@ -206,11 +206,6 @@ const musicData = [
         "playlist": "annoying noise"
     },
     {
-        "title": "ты не одна",
-        "artist": "диссоциативное расстройство",
-        "playlist": "annoying noise"
-    },
-    {
         "title": "прости я не знаю",
         "artist": "Серега Пират",
         "playlist": "annoying noise"
@@ -313,5 +308,5 @@ const musicData = [
 ];
 const musicStats = {
     "totalViews": 22,
-    "totalDurationSec": 8432
+    "totalDurationSec": 8315
 };
