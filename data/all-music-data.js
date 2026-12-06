@@ -1191,6 +1191,13 @@ const musicData = [
         "durationSeconds": 227
     },
     {
+        "title": "青春として",
+        "artist": "oddoloop",
+        "playlist": "Off Screen",
+        "duration": "4:48",
+        "durationSeconds": 288
+    },
+    {
         "title": "bleed",
         "artist": "Amotti",
         "playlist": "grave 2.0",
@@ -1612,7 +1619,7 @@ const musicData = [
     },
     {
         "title": "Tokyo Ghoul OP  / Опенинг Токийский Гуль cover by Ai Mori",
-        "artist": "Ai Mori",
+        "artist": "АйMori",
         "playlist": "grave 2.0",
         "duration": "4:13",
         "durationSeconds": 253
@@ -1626,7 +1633,7 @@ const musicData = [
     },
     {
         "title": "Naruto Shippuden Opening 3 Blue Bird   ナルト В память о Сергее Хромове",
-        "artist": "Ai Mori",
+        "artist": "АйMori",
         "playlist": "grave 2.0",
         "duration": "4:34",
         "durationSeconds": 274
@@ -8487,23 +8494,23 @@ const musicData = [
 ];
 const musicStats = {
     "totalViews": 1943,
-    "totalDurationSec": 218461,
+    "totalDurationSec": 218749,
     "lastUpdated": "Auto-generated"
 };
 const playlistsMeta = {
     "annoying noise": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CP2_1dgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3nc6PuA2sRed_GS4KXTMRXcYg3mwg"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CMLz1tgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3kqjssQsVUrW9q8mW_nzr7RAX8X1Q"
     },
     "Off Screen": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CP2_1dgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3mGdup_oP80tLuSQprFfwmtjxzS3A"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CMLz1tgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3nbd0VyExSivJ_GjSg2E8gfOyUnDQ"
     },
     "grave 2.0": {
-        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CP6_1dgG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3mr0VYaK4OfIL4uQkORedTdbpAL_A"
+        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CMPz1tgG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3ns7YF8A9A4Rs6Q1uboD0C0hykOhA"
     },
     "Game OSTs": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CILA1dgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3kWvAHmNzGgKT2bbDKVj-0Xhi4nqA"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CMfz1tgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3mFgeZ5TsA_oAsYw899NyYMD9TTAw"
     },
     "breakcore": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CILA1dgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3ltB9sN_-lImhyHMlmcN9Ozu1CIng"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CMfz1tgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3nGMZXw2CCl0XGkiNviNd_kqNf5xg"
     }
 };
