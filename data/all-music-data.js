@@ -1184,6 +1184,13 @@ const musicData = [
         "durationSeconds": 341
     },
     {
+        "title": "マイペース大王",
+        "artist": "Mia REGINA",
+        "playlist": "Off Screen",
+        "duration": "3:47",
+        "durationSeconds": 227
+    },
+    {
         "title": "bleed",
         "artist": "Amotti",
         "playlist": "grave 2.0",
@@ -5049,7 +5056,7 @@ const musicData = [
     },
     {
         "title": "SLAVA MARLOW — МАНИЯ ⊃｡•́‿•̀｡⊃━✿✿✿✿✿✿_ [ЭЛЬФ 1]",
-        "artist": "SLAVA MARLOW",
+        "artist": "Слава КПСС, SLAVA MARLOW",
         "playlist": "grave 2.0",
         "duration": "2:48",
         "durationSeconds": 168
@@ -6386,7 +6393,7 @@ const musicData = [
     },
     {
         "title": "Малышка любит бустера",
-        "artist": "soqql, Norman",
+        "artist": "Norman, soqql",
         "playlist": "grave 2.0",
         "duration": "2:38",
         "durationSeconds": 158
@@ -8479,24 +8486,24 @@ const musicData = [
     }
 ];
 const musicStats = {
-    "totalViews": 1939,
-    "totalDurationSec": 218234,
+    "totalViews": 1943,
+    "totalDurationSec": 218461,
     "lastUpdated": "Auto-generated"
 };
 const playlistsMeta = {
     "annoying noise": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CLOS0NgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3ltO48LvD7lmUOOrmiYShLN5vhJNA"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CMKb09gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3myPGrxRhuEUVjTHpv4U6XMMVepuQ"
     },
     "Off Screen": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CLOS0NgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3ld_-17-VHEr0nkc8j4HHPiQQc2YA"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CMOb09gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3l8QdIIttg3OzS13z7jxCBcghDqKw"
     },
     "grave 2.0": {
-        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CLSS0NgG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3lpSjoKHR3-_oeCM_QBXrL5_pOm1g"
+        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CMOb09gG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3kqJdwCa8llT0J7vRCs7RkpTNDAGA"
     },
     "Game OSTs": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CLeS0NgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3maL9gxSFRb4Zt1RV2HApj_XBQIZQ"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CMib09gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3mAUo15zxzm4b1pzawyi10OCFjHFw"
     },
     "breakcore": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CLiS0NgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3nx66STU0W0F4S0tw42pM_-ftugiw"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CMib09gG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3kxDnd4nQvULrGtWmvx5zH4C8U59A"
     }
 };
