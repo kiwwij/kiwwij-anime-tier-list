@@ -14,123 +14,134 @@ document.addEventListener('DOMContentLoaded', () => {
     if (ageCard) ageCard.textContent = `${age} лет`;
 
     if (typeof steamData !== 'undefined') {
-        if (steamData.profile && steamData.profile.avatar) {
-            document.getElementById('aboutAvatar').src = steamData.profile.avatar;
+        const avatarEl = document.getElementById('aboutAvatar');
+        if (avatarEl && steamData.profile && steamData.profile.avatar) {
+            avatarEl.src = steamData.profile.avatar;
         }
+
         const statusEl = document.getElementById('miniSteamStatus');
-        if (steamData.profile) {
+        if (statusEl && steamData.profile) {
             statusEl.textContent = steamData.profile.status;
             if (steamData.profile.statusColor) {
                 statusEl.style.color = steamData.profile.statusColor;
                 statusEl.style.backgroundColor = steamData.profile.statusColor + '25';
             }
         }
-        if (steamData.stats) {
-            document.getElementById('miniTotalGames').textContent = steamData.stats.total_games;
+
+        const totalGamesEl = document.getElementById('miniTotalGames');
+        if (totalGamesEl && steamData.stats) {
+            totalGamesEl.textContent = steamData.stats.total_games;
         }
     }
 });
 
-const steamGallery = [
-    { year: 2025, src: '../img/about me/steam25.1.png' },
-    { year: 2024, src: '../img/about me/steam24.1.png' },
-    { year: 2023, src: '../img/about me/steam23.1.png' },
-    { year: 2022, src: '../img/about me/steam22.1.png' }
-];
-
-const twitchGallery = [
-    { year: 2025, src: '../img/about me/twitch25.png' },
-    { year: 2024, src: '../img/about me/twitch24.png' },
-    { year: 2023, src: '../img/about me/twitch23.png' }
-];
-
-const discordGallery2025 = [
-    { year: 2025, src: '../img/about me/discrod 2025/1.png' },
-    { year: 2025, src: '../img/about me/discrod 2025/2.png' },
-    { year: 2025, src: '../img/about me/discrod 2025/3.png' },
-    { year: 2025, src: '../img/about me/discrod 2025/4.png' },
-    { year: 2025, src: '../img/about me/discrod 2025/5.png' },
-    { year: 2025, src: '../img/about me/discrod 2025/6.png' },
-    { year: 2025, src: '../img/about me/discrod 2025/7.png' },
-    { year: 2025, src: '../img/about me/discrod 2025/8.png' },
-    { year: 2025, src: '../img/about me/discrod 2025/9.png' }
-];
-
-const discordGallery2026 = [
-    { year: 2025, src: '../img/about me/discrod 2026/1.png' },
-    { year: 2025, src: '../img/about me/discrod 2026/2.png' },
-    { year: 2025, src: '../img/about me/discrod 2026/3.png' },
-    { year: 2025, src: '../img/about me/discrod 2026/4.png' },
-    { year: 2025, src: '../img/about me/discrod 2026/5.png' },
-    { year: 2025, src: '../img/about me/discrod 2026/6.png' },
-    { year: 2025, src: '../img/about me/discrod 2026/7.png' },
-    { year: 2025, src: '../img/about me/discrod 2026/8.png' },
-    { year: 2025, src: '../img/about me/discrod 2026/9.png' }
-];
-
-steamGallery.sort((a, b) => a.year - b.year);
-twitchGallery.sort((a, b) => a.year - b.year);
-
+let currentGallery = [];
 let currentIndex = 0;
 let currentGalleryType = 'steam';
 
-function getCurrentGalleryArray() {
-    if (currentGalleryType === 'steam') return steamGallery;
-    if (currentGalleryType === 'twitch') return twitchGallery;
-    if (currentGalleryType === 'discord2025') return discordGallery2025;
-    if (currentGalleryType === 'discord2026') return discordGallery2026;
-    return [];
-}
-
-function openLightbox(index, type) {
+function openLightbox(element, type) {
     currentGalleryType = type;
-    currentIndex = index;
+
+    const container = element.closest(
+        '.twitch-scroll-container, .steam-vertical-scroll, .discord-scroll-container'
+    );
+    if (!container) return;
+
+    const links = Array.from(container.querySelectorAll('.gallery-link'));
+    currentGallery = links.map(link => {
+        const img = link.querySelector('img');
+        return {
+            src: img ? img.getAttribute('src') : '',
+            alt: img ? img.getAttribute('alt') : ''
+        };
+    });
+
+    currentIndex = links.indexOf(element);
+    if (currentIndex === -1) currentIndex = 0;
+
     updateLightbox();
     document.getElementById('lightbox').style.display = 'flex';
+    document.body.style.overflow = 'hidden';
 }
 
 function updateLightbox() {
     const img = document.getElementById('lightbox-img');
     const caption = document.getElementById('lightbox-caption');
-    const gallery = getCurrentGalleryArray();
 
-    if (gallery.length > 0 && gallery[currentIndex]) {
-        img.src = gallery[currentIndex].src;
-        
-        let label = '';
-        if (currentGalleryType === 'steam') label = 'Steam';
-        else if (currentGalleryType === 'twitch') label = 'Twitch';
-        else if (currentGalleryType === 'discord') label = 'Discord';
+    if (currentGallery.length > 0 && currentGallery[currentIndex]) {
+        const item = currentGallery[currentIndex];
+        img.src = item.src;
+        img.alt = item.alt;
 
-        if (currentGalleryType === 'discord') {
-             caption.textContent = `${label} ${gallery[currentIndex].year} (${currentIndex + 1} из ${gallery.length})`;
+        if (currentGalleryType === 'steam') {
+            caption.textContent = `Steam ${item.alt}`;
+        } else if (currentGalleryType === 'twitch') {
+            caption.textContent = `Twitch ${item.alt}`;
+        } else if (currentGalleryType.startsWith('discord')) {
+            const year = currentGalleryType.replace('discord', '');
+            caption.textContent = `Discord ${year} (${currentIndex + 1} из ${currentGallery.length})`;
         } else {
-             caption.textContent = `${label} ${gallery[currentIndex].year}`;
+            caption.textContent = item.alt || '';
         }
     }
 }
 
-function changeImage(n) {
-    const gallery = getCurrentGalleryArray();
-    currentIndex += n;
-
-    if (currentIndex >= gallery.length) currentIndex = 0;
-    if (currentIndex < 0) currentIndex = gallery.length - 1;
-
+function changeImage(step) {
+    if (!currentGallery.length) return;
+    currentIndex = (currentIndex + step + currentGallery.length) % currentGallery.length;
     updateLightbox();
 }
 
 function closeLightbox() {
     document.getElementById('lightbox').style.display = 'none';
+    document.body.style.overflow = '';
 }
 
-document.addEventListener('keydown', function(event) {
-    if (document.getElementById('lightbox').style.display === 'flex') {
-        if (event.key === "Escape") closeLightbox();
-        if (event.key === "ArrowRight") changeImage(1);
-        if (event.key === "ArrowLeft") changeImage(-1);
+document.addEventListener('keydown', (event) => {
+    const lightbox = document.getElementById('lightbox');
+    if (lightbox && lightbox.style.display === 'flex') {
+        if (event.key === 'Escape') closeLightbox();
+        if (event.key === 'ArrowRight') changeImage(1);
+        if (event.key === 'ArrowLeft') changeImage(-1);
     }
 });
+
+(() => {
+    const lightbox = document.getElementById('lightbox');
+    if (!lightbox) return;
+
+    let touchStartX = 0;
+    let touchEndX = 0;
+
+    lightbox.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    lightbox.addEventListener('touchend', (e) => {
+        touchEndX = e.changedTouches[0].screenX;
+        const diff = touchStartX - touchEndX;
+        if (Math.abs(diff) > 50) {
+            changeImage(diff > 0 ? 1 : -1);
+        }
+    }, { passive: true });
+})();
+
+function switchDiscordYear(year, btn) {
+    const panel = btn.closest('.glass-panel');
+    if (!panel) return;
+
+    panel.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    panel.querySelectorAll('.discord-scroll-container').forEach(el => {
+        el.classList.remove('active');
+    });
+
+    const activeContainer = document.getElementById(`discord-${year}`);
+    if (activeContainer) {
+        activeContainer.classList.add('active');
+    }
+}
 
 const konamiCode = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
 let currentInput = [];
@@ -148,7 +159,7 @@ function activateGlitchMode() {
     document.body.style.filter = 'invert(1) hue-rotate(180deg)';
     document.body.style.transition = 'all 0.5s ease';
     alert('СЕКРЕТНЫЙ РЕЖИМ: Активирован визуальный глитч!');
-    
+
     setTimeout(() => {
         document.body.style.filter = 'none';
     }, 5000);
@@ -161,12 +172,12 @@ if (avatar) {
     avatar.style.cursor = 'pointer';
     avatar.addEventListener('click', () => {
         clickCount++;
-        
+
         avatar.style.transform = 'scale(1.1) rotate(5deg)';
         setTimeout(() => avatar.style.transform = 'scale(1)', 100);
 
         if (clickCount === 10) {
-            avatar.src = 'https://kiwwij.github.io/kiwwij-anime-tier-list/img/about%20me/secret_avatar.png'; 
+            avatar.src = 'https://kiwwij.github.io/kiwwij-anime-tier-list/img/about%20me/secret_avatar.png';
             avatar.style.border = '3px solid red';
             avatar.style.boxShadow = '0 0 20px rgba(255, 0, 0, 0.5)';
             console.log('Пасхалка: Йошимура активирован!');
@@ -174,13 +185,13 @@ if (avatar) {
     });
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-    if (typeof socialData === "undefined") {
-        console.warn("socialData не найден");
+document.addEventListener('DOMContentLoaded', () => {
+    if (typeof socialData === 'undefined') {
+        console.warn('socialData не найден');
         return;
     }
 
-    const ytBox = document.getElementById("yt-video-container");
+    const ytBox = document.getElementById('yt-video-container');
 
     if (ytBox && socialData.youtube && socialData.youtube.lastVideoId) {
         const videoId = socialData.youtube.lastVideoId;
@@ -196,20 +207,20 @@ document.addEventListener("DOMContentLoaded", () => {
         ytBox.innerHTML = `<p style="color:#94a3b8">Видео не найдено</p>`;
     }
 
-    const tgBox = document.getElementById("tg-post-container");
+    const tgBox = document.getElementById('tg-post-container');
 
     if (tgBox && socialData.telegram && socialData.telegram.lastPostId) {
-        tgBox.innerHTML = "";
+        tgBox.innerHTML = '';
 
-        const script = document.createElement("script");
+        const script = document.createElement('script');
         script.async = true;
-        script.src = "https://telegram.org/js/telegram-widget.js?22";
+        script.src = 'https://telegram.org/js/telegram-widget.js?22';
         script.setAttribute(
-            "data-telegram-post",
+            'data-telegram-post',
             `${socialData.telegram.channelName}/${socialData.telegram.lastPostId}`
         );
-        script.setAttribute("data-width", "100%");
-        script.setAttribute("data-dark", "1");
+        script.setAttribute('data-width', '100%');
+        script.setAttribute('data-dark', '1');
 
         tgBox.appendChild(script);
     } else if (tgBox) {
@@ -217,36 +228,16 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 });
 
-function switchDiscordYear(year, btn) {
-    const parent = btn.parentElement;
-    parent.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-
-    const containers = ['discord-2025', 'discord-2026'];
-    containers.forEach(id => {
-        const el = document.getElementById(id);
-        if (el) {
-            el.style.display = 'none';
-            el.classList.remove('active');
-        }
-    });
-
-    const activeGrid = document.getElementById(`discord-${year}`);
-    if (activeGrid) {
-        activeGrid.style.display = ''; 
-        activeGrid.classList.add('active');
-    }
-}
-
 function maybeSpawnZoro() {
-    if (Math.random() > 0.05) return; 
-
+    if (Math.random() > 0.05) return;
     if (document.querySelector('.zoro-lost')) return;
 
-    console.log("⚔️ Zoro is lost again...");
+    console.log('⚔️ Zoro is lost again...');
 
     const zoro = document.createElement('img');
-    zoro.src = (window.location.pathname.includes('/pages/') || window.location.pathname.includes('/extra/')) ? '../img/roronoa_zoro.png' : 'img/roronoa_zoro.png'; 
+    zoro.src = (window.location.pathname.includes('/pages/') || window.location.pathname.includes('/extra/'))
+        ? '../img/roronoa_zoro.png'
+        : 'img/roronoa_zoro.png';
     zoro.className = 'zoro-lost';
     document.body.appendChild(zoro);
 
@@ -259,10 +250,15 @@ function maybeSpawnZoro() {
     }, 12000);
 }
 
-if (typeof tabButtons !== 'undefined') {
-    tabButtons.forEach(btn => {
-        btn.addEventListener('click', maybeSpawnZoro);
-    });
-}
-
 setTimeout(maybeSpawnZoro, 1000);
+
+document.addEventListener('DOMContentLoaded', () => {
+    const currentYear = String(new Date().getFullYear());
+    const buttons = Array.from(document.querySelectorAll('.year-tabs .tab-btn'));
+    const targetBtn =
+        buttons.find(btn => btn.textContent.trim() === currentYear) || buttons[0];
+
+    if (targetBtn) {
+        switchDiscordYear(targetBtn.textContent.trim(), targetBtn);
+    }
+});

@@ -95,6 +95,11 @@ if (typeof tierListData !== 'undefined') {
                 review: "Прикольный вкус персика. Вообще там ещё вкусы другие, но персик чувствуется больше всего. Но этот вкус чисто на 1 раз, больше пить не мог. Думаю 0.25л в самый раз.", 
                 img: "energydrink/NON STOP Splash Juice.png"
             },
+            {
+                title: "Monster Energy Juice Voodoo Grape Juice",
+                review: "Лёгкий виноградный вкус с добавлением фруктового сока, ещё бы кислинки побольше и был бы вообще топчик.",
+                img: "energydrink/Monster Energy Juice Voodoo Grape Juice.png"
+            },
         ],
         'B': [
             { 
@@ -195,9 +200,14 @@ if (typeof tierListData !== 'undefined') {
                 img: "energydrink/Non Stop Spark.webp"
             },
             {
-                title: "Monster Energy Lando Norris Zero Sugar.png",
+                title: "Monster Energy Lando Norris Zero Sugar",
                 review: "Непонятный микс фруктов. Нет чётко выраженного вкуса. Послевкусие сладкое. Прикольный дизайн банки, а сам энергетос зелёный. Попробовать можно, но пить на постоянке нет.",
                 img: "energydrink/Monster Energy Lando Norris Zero Sugar.png"
+            },
+            {
+                title: "Monster Energy Monster Ultra red",
+                review: "Барбариска с кислинкой, на 1 раз.",
+                img: "energydrink/Monster Energy Monster Ultra red.png"
             },
         ],
         'D': [

@@ -1,7 +1,6 @@
 const STEAM_CACHE_KEY = 'site_posters_cache_v8';
 apiCache = JSON.parse(localStorage.getItem(STEAM_CACHE_KEY) || '{}');
 
-// === СПИСОК ИСКЛЮЧЕНИЙ ===
 const LOCAL_ONLY_GAMES = [
     "Ship of Fools",
     "Red Hood's Woods",
@@ -20,6 +19,9 @@ const LOCAL_ONLY_GAMES = [
     "The Song of Saya",
     "Re:ZERO -Starting Life in Another World- The Prophecy of the Throne",
     "AION 2",
+    // "Code Vein II",
+    // "",
+    // "",
     // "",
     // "",
 ];

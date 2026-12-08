@@ -12,7 +12,7 @@ const gameRatingScales = {
         { rank: 'Лучшие', color: 'bg-red-500' },
         { rank: 'Дикий кайф', color: 'bg-orange-500' },
         { rank: 'Крепкий проект', color: 'bg-yellow-400' },
-        { rank: 'Прошёл и забыл', color: 'bg-green-500' },
+        { rank: 'Среднячок', color: 'bg-green-500' },
         { rank: 'В этом что-то есть', color: 'bg-blue-500' },
         { rank: 'Рофло игра', color: 'bg-purple-500' },
         { rank: 'Alt+F4 и Рефанд', color: 'bg-gray-600' }
@@ -124,18 +124,6 @@ if (typeof tierListData !== 'undefined') {
                     review: "Частичное ревью - https://steamcommunity.com/id/serhiosergey/recommended/750920/",
                 },
                 {
-                    title: "Sekiro: shadows die twice",
-                    review: "Одна из самых неинтересных мне игр Бабадзаки. Короткая, заточена на парирование, но  всё равно прикольная. Ревью - https://steamcommunity.com/profiles/76561199512523461/recommended/814380/",
-                },
-                {
-                    title: "Valorant",
-                    review: "Не моя игра, ну не получается у меня в ней играть.",
-                },
-                {
-                    title: "Marvel Rivals",
-                    review: "Офигенные скины.",
-                },
-                {
                     title: "Honkai Star Rail",
                     review: "Стой, стой, стой. Дай всё объясню. На выходе мне игра понравилась даже больше чем геншин. Она не такая душная, нет открытого мира. Быстро зашёл, прошёл и вышел. И я прошёл HSR за пол года. Собрал 2 пачки, прокачал и закрыл карту. Вот и всё. Сейчас я бы в неё не смог играть с таким же рвением. Видос по ней - https://www.youtube.com/watch?v=nuKPX3VKD7g",
                 },
@@ -170,6 +158,10 @@ if (typeof tierListData !== 'undefined') {
                     review: "Ревью - https://steamcommunity.com/id/serhiosergey/recommended/1196590/",
                 },
                 {
+                    title: "Sekiro: shadows die twice",
+                    review: "Одна из самых неинтересных мне игр Бабадзаки. Короткая, заточена на парирование, но  всё равно прикольная. Ревью - https://steamcommunity.com/profiles/76561199512523461/recommended/814380/",
+                },
+                {
                     title: "Resident Evil 4 Remake",
                     review: "Ревью - https://steamcommunity.com/id/serhiosergey/recommended/2050650/",
                 },
@@ -198,6 +190,10 @@ if (typeof tierListData !== 'undefined') {
                     review: "Мене интереснее, чем БГ3. Самому играть в неё скучно, поэтому играл с другом. Поиграли 20+ часов, поссорились и на этом всё.",
                 },
                 {
+                    title: "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+                    review: "Ревью - https://steamcommunity.com/id/serhiosergey/recommended/1643320/",
+                },
+                {
                     title: "Resident Evil 6",
                     review: "Проходили с другом, было весело. Но это пока самая слабая, неинтересная часть RE, а ещё я с этой части понял насколько много в этой серии игр самоповторов.",
                 },
@@ -209,6 +205,10 @@ if (typeof tierListData !== 'undefined') {
                 {
                     title: "Hollow Knight",
                     review: "",
+                },
+                {
+                    title: "Marvel Rivals",
+                    review: "Офигенные скины.",
                 },
                 {
                     title: "Slime Rancher 2",
@@ -526,18 +526,6 @@ if (typeof tierListData !== 'undefined') {
                     title: "READY OR NOT",
                     review: "Играли с другом, прошли 2-3 миссии и застряли. Ну и решили дропнуть, но в целом неплохая игра.",
                 },
-                {
-                    title: "The Last of Us Part II Remastered",
-                    review: "У меня просто не хватило оперативки, чтобы зупустить эту игру.",
-                },
-                {
-                    title: "The Elder Scrolls IV: Oblivion Remastered",
-                    review: "Небольшое ревью - https://telegra.ph/The-Elder-Scrolls-IV-Oblivion-Remastered-review-03-14",
-                },
-                {
-                    title: "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-                    review: "Ревью - ",
-                },
             ],
             'E': [
                 {
@@ -592,8 +580,29 @@ if (typeof tierListData !== 'undefined') {
             ],
             'F': [
                 {
+                    title: "The Last of Us Part II Remastered",
+                    review: "У меня просто не хватило оперативки, чтобы зупустить эту игру.",
+                },
+                {
+                    title: "The Elder Scrolls IV: Oblivion Remastered",
+                    review: "Небольшое ревью - https://telegra.ph/The-Elder-Scrolls-IV-Oblivion-Remastered-review-03-14",
+                },
+                {
                     title: "Dota 2",
                     review: "кал",
+                },
+                {
+                    title: "Valorant",
+                    review: "Не моя игра, ну не получается у меня в ней играть.",
+                },
+                {
+                    title: "Code Vein II",
+                    review: "Игра мне не понравилась, начиная от перегруженности интерфейса, заканчивая плохой оптимизацией и цветокором. Модельки и текстурки красивые, но кроме как в графике я не почувствал улучшений, если сравнивать с-1ой игрой. Жалко что не смогу своего персонажа провести через лор 2-ой части, но блин... вообще не было кайфа играть. Я бы мог себе пересилить, но не стал этого делать.",
+                    img: "games/Code_Vein_II.jpg",
+                },
+                {
+                    title: "Silent Hill f",
+                    review: "Начало тягомотное, управление неудобное, графика красивая, оптимизация неплохая.",
                 },
                 {
                     title: "Detroit: Become Human",
@@ -607,6 +616,10 @@ if (typeof tierListData !== 'undefined') {
                     title: "League of Legends",
                     review: "Если научится и понять как играть, то игра будет интересной и возможно будет приносить удовольствие. Но если не научится, то будет скучно и не интересно.",
                     img: "games/League_of_Legends.jpg",
+                },
+                {
+                    title: "Fortnite",
+                    review: "После обновы с пиратским токеном, они потеряли лучшего игрока.",
                 },
                 {
                     title: "Counter-Strike 2",
@@ -666,6 +679,10 @@ if (typeof tierListData !== 'undefined') {
                 {
                     title: "No Rest for the Wicked",
                     review: "Пытались пройти с другом. Потратили 2 часа для того чтобы понят куда идти по сюжету, 10 мин чё-то посмотрели, а потом снова не поняли куда идти. -1к+ грн",
+                },
+                {
+                    title: "Alice: Madness Returns",
+                    review: "Не хотела запускаться.",
                 },
                 {
                     title: "Rust",

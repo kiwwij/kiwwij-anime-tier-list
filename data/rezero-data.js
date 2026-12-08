@@ -5,7 +5,7 @@ const rezeroRatingScales = {
         { rank: 'B', color: 'bg-yellow-400' },
         { rank: 'C', color: 'bg-green-500' },
         { rank: 'D', color: 'bg-blue-500' },
-        { rank: 'E', color: 'bg-purple-500' },
+//         { rank: 'E', color: 'bg-purple-500' },
 //         { rank: 'F', color: 'bg-gray-600' }
     ],
 
@@ -15,7 +15,7 @@ const rezeroRatingScales = {
         { rank: 'Отлично', color: 'bg-yellow-400' },
         { rank: 'Хорошо', color: 'bg-green-500' },
         { rank: 'Неплохо', color: 'bg-blue-500' },
-        { rank: 'Скучно', color: 'bg-purple-500' },
+//         { rank: 'Скучно', color: 'bg-purple-500' },
         { rank: 'Скоро прочитаю', color: 'bg-gray-600' }
     ]
 };
@@ -301,6 +301,11 @@ if (typeof tierListData !== 'undefined') {
                 review: "Побег с замка. Новая фракция Капеллы, её учасники. Родители Ехидны. Круш ничего не вспомнила. Падающий замок.",
                 img: "rezero/46.jpg"
             },
+            { 
+                title: "Re:Zero Ранобэ Том 47", 
+                review: "Узнаём способоности, членов и мотивы организации Капеллы, а также про учасников шести языков. Летающая крепость становится штаб сопротивления. Нам рассказывают про Хейнкеля и Луанну. И клифхенгер - помощь в убийстве матери.",
+                img: "rezero/47.jpg"
+            },
             ],
         'D': [
             { 
@@ -311,16 +316,16 @@ if (typeof tierListData !== 'undefined') {
             ],
         'E': [],
         'F': [
-            { 
-                title: "Re:Zero Ранобэ Том 47", 
-                review: "Узнаём способоности, членов и мотивы организации Капеллы, а также про учасников шести языков. Летающая крепость становится штаб сопротивления..",
-                img: "rezero/47.jpg"
-            },
-            { 
-                title: "Arc 10 – The Land of the Lion Kings", 
-                review: "10-ая арка...", 
-                img: "rezero/10.png"
-            },
+//             { 
+//                 title: "Re:Zero Ранобэ Том 48", 
+//                 review: "",
+//                 img: "rezero/48.jpg"
+//             },
+//             { 
+//                 title: "Arc 10 – The Land of the Lion Kings", 
+//                 review: "10-ая арка...", 
+//                 img: "rezero/10.png"
+//             },
             ]
     };
 }
