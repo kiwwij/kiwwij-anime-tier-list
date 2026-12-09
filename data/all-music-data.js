@@ -1198,6 +1198,27 @@ const musicData = [
         "durationSeconds": 288
     },
     {
+        "title": "GOOD MORNING MYLANCORE",
+        "artist": "XP.UFX., Riversmelt",
+        "playlist": "grave 2.0",
+        "duration": "1:42",
+        "durationSeconds": 102
+    },
+    {
+        "title": "erdekagi — Больше чем цена на Aviasales [TikTok Extended Version]",
+        "artist": "erdekagi",
+        "playlist": "grave 2.0",
+        "duration": "2:02",
+        "durationSeconds": 122
+    },
+    {
+        "title": "Саппорт, который смог",
+        "artist": "Twinky",
+        "playlist": "grave 2.0",
+        "duration": "2:11",
+        "durationSeconds": 131
+    },
+    {
         "title": "\"Гей гу, гей га\" – Song of Ukrainian Insurgent Army",
         "artist": "Animarches",
         "playlist": "grave 2.0",
@@ -8501,23 +8522,23 @@ const musicData = [
 ];
 const musicStats = {
     "totalViews": 1943,
-    "totalDurationSec": 218839,
+    "totalDurationSec": 219194,
     "lastUpdated": "Auto-generated"
 };
 const playlistsMeta = {
     "annoying noise": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CKCR4tgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3mE7mHuKuR8ELnaur02nB45wItXBw"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqlgCtFnLEi7x7uFdu6mQj-C/studio_square_thumbnail.jpg?sqp=CIT64tgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgj_uJTTBg&rs=AMzJL3kHAEIEOcHqn3sJ3vglBw_3dh4nxg"
     },
     "Off Screen": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CKCR4tgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3mvvnGp1JErwYeCpCfAdhL9GgColw"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqmmF8hmlVcQXWpUBai2C7EZ/studio_square_thumbnail.jpg?sqp=CIX64tgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiux7TOBg&rs=AMzJL3nUlwtf_yI3pSlxRtzlQlGBZl69GQ"
     },
     "grave 2.0": {
-        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CKGR4tgG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3nXI8yExfQN4IXHukZuL2iZ8ipqUg"
+        "poster": "https://i.ytimg.com/pl_c/PLJEQq6rpQoyE/generated_thumbnail.jpg?sqp=CIb64tgG-oaymwEUCKAEEKAEIABIWvqriqkDBBoCCAGi85f_AwYI1qLo1gY&rs=AMzJL3nT4LF1nw3LPAr6O9Wfdw_8sPrCGQ"
     },
     "Game OSTs": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CKWR4tgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3kFI1XCNOudeVs3ttJJI0a25Hu3tA"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqkDuC__SDej4G0zxH4KKTCJ/studio_square_thumbnail.jpg?sqp=CIr64tgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgimiOHNBg&rs=AMzJL3n-HhFhXKOqetJ0dKhnbb7uxwV-wQ"
     },
     "breakcore": {
-        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CKWR4tgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3la6bOcxsV5epWLfsGIGfcY2MWzsw"
+        "poster": "https://i.ytimg.com/pl_c/PLov5IgTS5pqnkO9-TBA6AJOF9-2tvdvXk/studio_square_thumbnail.jpg?sqp=CIr64tgG-oaymwEKCKAEEKAEIABIWqLzl_8DBgiCu5HQBg&rs=AMzJL3knovce0-jt9u8uL9RsPVUEHlU46g"
     }
 };
