@@ -4,8 +4,8 @@ const steamData = {
         "nickname": "kiwwij",
         "avatar": "https://avatars.steamstatic.com/7c0b74ccea58f25e7e04788d5ae2b3c34cd695e7_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/serhiosergey/",
-        "status": "Online",
-        "statusColor": "#4CAF50",
+        "status": "Offline",
+        "statusColor": "#9E9E9E",
         "level": 41,
         "age": 6.9
     },
@@ -44,6 +44,14 @@ const steamData = {
             "hours": 1.3,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2362060/header.jpg",
             "url": "https://store.steampowered.com/app/2362060"
+        },
+        {
+            "appid": 2277560,
+            "name": "WUCHANG: Fallen Feathers",
+            "playtime_2weeks": 0.7,
+            "hours": 0.7,
+            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2277560/header.jpg",
+            "url": "https://store.steampowered.com/app/2277560"
         },
         {
             "appid": 920490,
