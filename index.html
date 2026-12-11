@@ -3,6 +3,39 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script>
+        (() => {
+            const redirectUrl = "https://kiwwij.github.io/kiwwij-media-hub/index.html";
+            const bypassParameter = "stay";
+            const bypassCode = "kiwwij";
+            const sessionKey = "kiwwij_legacy_page_bypass";
+            const currentUrl = new URL(window.location.href);
+
+            let bypassEnabled = false;
+
+            try {
+                bypassEnabled = sessionStorage.getItem(sessionKey) === "1";
+            } catch (error) {
+            }
+
+            if (currentUrl.searchParams.get(bypassParameter) === bypassCode) {
+                bypassEnabled = true;
+
+                try {
+                    sessionStorage.setItem(sessionKey, "1");
+                } catch (error) {
+                }
+
+                currentUrl.searchParams.delete(bypassParameter);
+                history.replaceState(null, "", currentUrl.pathname + currentUrl.search + currentUrl.hash);
+            }
+
+            if (!bypassEnabled) {
+                window.location.replace(redirectUrl);
+            }
+        })();
+    </script>
     <title>Мой Аниме Тир-Лист</title>
     
     <link rel="icon" type="image/x-icon" href="https://i.pinimg.com/originals/53/a0/3d/53a03dfe10d137fe7427b48471e2c5aa.gif" />
