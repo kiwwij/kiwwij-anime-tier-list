@@ -4,30 +4,38 @@ const steamData = {
         "nickname": "kiwwij",
         "avatar": "https://avatars.steamstatic.com/7c0b74ccea58f25e7e04788d5ae2b3c34cd695e7_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/serhiosergey/",
-        "status": "Offline",
-        "statusColor": "#9E9E9E",
+        "status": "In Game",
+        "statusColor": "#4CAF50",
         "level": 41,
         "age": 6.9
     },
     "stats": {
-        "total_games": 313
+        "total_games": 312
     },
     "recent_games": [
         {
             "appid": 570,
             "name": "Dota 2",
-            "playtime_2weeks": 26.5,
-            "hours": 3831.6,
+            "playtime_2weeks": 27.7,
+            "hours": 3833.6,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg",
             "url": "https://store.steampowered.com/app/570"
         },
         {
             "appid": 1643320,
             "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-            "playtime_2weeks": 9.3,
+            "playtime_2weeks": 7.2,
             "hours": 22.1,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1643320/header.jpg",
             "url": "https://store.steampowered.com/app/1643320"
+        },
+        {
+            "appid": 2277560,
+            "name": "WUCHANG: Fallen Feathers",
+            "playtime_2weeks": 1.4,
+            "hours": 1.4,
+            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2277560/header.jpg",
+            "url": "https://store.steampowered.com/app/2277560"
         },
         {
             "appid": 2947440,
@@ -46,14 +54,6 @@ const steamData = {
             "url": "https://store.steampowered.com/app/2362060"
         },
         {
-            "appid": 2277560,
-            "name": "WUCHANG: Fallen Feathers",
-            "playtime_2weeks": 0.7,
-            "hours": 0.7,
-            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2277560/header.jpg",
-            "url": "https://store.steampowered.com/app/2277560"
-        },
-        {
             "appid": 920490,
             "name": "Driver Booster for Steam",
             "playtime_2weeks": 0.3,
@@ -62,20 +62,20 @@ const steamData = {
             "url": "https://store.steampowered.com/app/920490"
         },
         {
-            "appid": 4255580,
-            "name": "Mouse X",
-            "playtime_2weeks": 0.2,
-            "hours": 1.5,
-            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4255580/header.jpg",
-            "url": "https://store.steampowered.com/app/4255580"
-        },
-        {
             "appid": 19680,
             "name": "Alice: Madness Returns",
             "playtime_2weeks": 0.2,
             "hours": 0.2,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/19680/header.jpg",
             "url": "https://store.steampowered.com/app/19680"
+        },
+        {
+            "appid": 4255580,
+            "name": "Mouse X",
+            "playtime_2weeks": 0.1,
+            "hours": 1.5,
+            "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4255580/header.jpg",
+            "url": "https://store.steampowered.com/app/4255580"
         },
         {
             "appid": 1905180,
@@ -98,7 +98,7 @@ const steamData = {
         {
             "appid": 570,
             "name": "Dota 2",
-            "hours": 3831.6,
+            "hours": 3833.6,
             "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg",
             "url": "https://store.steampowered.com/app/570",
             "tags": [
